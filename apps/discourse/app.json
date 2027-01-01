@@ -6,6 +6,10 @@
     "appTypeCN": "建站",
     "appversion": [
         {
+            "m_version": "2026.7.7",
+            "s_version": []
+        },
+        {
             "m_version": "3.5.1",
             "s_version": []
         }

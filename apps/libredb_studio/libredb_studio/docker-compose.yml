@@ -6,6 +6,8 @@ services:
     environment:
       - STORAGE_PROVIDER=sqlite
       - STORAGE_SQLITE_PATH=/app/data/libredb-storage.db
+      # 面板默认通过 http://IP:端口 访问。没有这一项时，会话 Cookie 带 Secure 标志，浏览器在普通 HTTP 下会丢弃它，导致无法登录。
+      - AUTH_COOKIE_SECURE=false
     volumes:
       - ${APP_PATH}/data:/app/data
     extra_hosts:

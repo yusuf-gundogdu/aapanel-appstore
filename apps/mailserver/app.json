@@ -5,6 +5,7 @@
     "apptype": "Email",
     "appTypeCN": "邮件/邮局",
     "appversion": [
+        {"m_version":"18","s_version":["1.2"]},
         {"m_version":"14","s_version":["0.0"]}
     ],
     "appdesc": "一个简单的Docker邮件服务器",

@@ -1,5 +1,5 @@
 {
-    "appid": 304,
+    "appid": 308,
     "appname": "libredb_studio",
     "apptitle": "LibreDB Studio",
     "apptype": "Tools",
@@ -10,14 +10,13 @@
             "s_version": []
         },
         {
-            "m_version": "0",
+            "m_version": "2",
             "s_version": [
-                "17.0",
-                "16.2"
+                "9.0"
             ]
         }
     ],
-    "appdesc": "LibreDB Studio 是一款基于浏览器的自托管数据库 IDE，采用 MIT 开源协议，支持 PostgreSQL、MySQL、MongoDB、Redis、ClickHouse 等 18 种数据库引擎，内置 OIDC 单点登录、RBAC 权限与查询审计日志。首次启动时管理员密码会输出到容器日志。",
+    "appdesc": "LibreDB Studio 是一款基于浏览器的自托管数据库 IDE，采用 MIT 开源协议，支持 PostgreSQL、MySQL、MongoDB、Redis、ClickHouse 等 40 多种数据库引擎，内置 OIDC 单点登录、RBAC 权限与查询审计日志。首次启动时管理员密码会输出到容器日志。",
     "appstatus": 1,
     "icon": "",
     "sort": 22,

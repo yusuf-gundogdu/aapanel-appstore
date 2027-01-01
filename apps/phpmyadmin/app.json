@@ -5,7 +5,7 @@
     "apptype": "Tools",
     "appTypeCN": "实用工具",
     "appversion": [
-        {"m_version":"5","s_version":["2.1","1.3","0.4"]}
+        {"m_version":"5","s_version":["2.3","2.1","1.3","0.4"]}
     ],
     "appdesc": "著名Web端MySQL管理工具",
     "appstatus": 1,

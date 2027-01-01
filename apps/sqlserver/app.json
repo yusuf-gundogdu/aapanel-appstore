@@ -5,6 +5,7 @@
     "apptype": "Database",
     "appTypeCN": "数据库",
     "appversion": [
+        {"m_version":"2025","s_version":[]},
         {"m_version":"2022","s_version":[]},
         {"m_version":"2019","s_version":[]},
         {"m_version":"2017","s_version":[]}

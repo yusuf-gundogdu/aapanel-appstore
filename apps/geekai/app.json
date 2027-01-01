@@ -5,7 +5,7 @@
     "apptype": "AI",
     "appTypeCN": "AI/大模型",
     "appversion": [
-        {"m_version":"4","s_version":["1.8","1.6","1.5","0.8"]}
+        {"m_version":"4","s_version":["3.1","1.8","1.6","1.5","0.8"]}
     ],
     "appdesc": "一键搭建属于自己的AI助手平台",
     "appstatus": 1,

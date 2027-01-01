@@ -5,7 +5,7 @@
     "apptype": "Tools",
     "appTypeCN": "实用工具",
     "appversion": [
-        {"m_version":"2","s_version":["11.3","11.2","11.1","11.0","10.4"]}
+        {"m_version":"2","s_version":["17.1","11.3","11.2","11.1","11.0","10.4"]}
     ],
     "appdesc": "一个可视化的反向代理管理系统，基于Nginx",
     "appstatus": 1,

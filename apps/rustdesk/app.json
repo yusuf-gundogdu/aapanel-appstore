@@ -5,7 +5,7 @@
     "apptype": "Tools",
     "appTypeCN": "实用工具",
     "appversion": [
-        {"m_version":"1","s_version":["1.11","1.10"]}
+        {"m_version":"1","s_version":["1.16","1.11","1.10"]}
     ],
     "appdesc": "一个功能齐全的开源远程控制替代品",
     "appstatus": 1,

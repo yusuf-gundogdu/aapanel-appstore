@@ -5,7 +5,7 @@
     "apptype": "Email",
     "appTypeCN": "邮件/邮局",
     "appversion": [
-        {"m_version":"1","s_version":["6.8","5.8"]}
+        {"m_version":"1","s_version":["7.7","6.8","5.8"]}
     ],
     "appdesc": "一个基于浏览器的多语言 IMAP 客户端，具有类似应用程序的用户界面",
     "appstatus": 1,

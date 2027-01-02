@@ -5,7 +5,8 @@
     "apptype": "Middleware",
     "appTypeCN": "中间件",
     "appversion": [
-        {"m_version":"5","s_version":["7.2","6.1"]}
+        {"m_version":"6","s_version":["3.4"]},
+        {"m_version":"5","s_version":["8.9","7.2","6.1"]}
     ],
     "appdesc": "EMQX 是一款开源的大规模分布式 MQTT 消息服务器",
     "appstatus": 1,

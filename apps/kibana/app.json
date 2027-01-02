@@ -5,6 +5,7 @@
     "apptype": "Tools",
     "appTypeCN": "实用工具",
     "appversion": [
+        {"m_version":"9","s_version":["6.0"]},
         {"m_version":"8","s_version":["15.0"]},
         {"m_version":"7","s_version":["17.23"]}
     ],

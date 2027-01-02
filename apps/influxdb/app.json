@@ -5,7 +5,7 @@
     "apptype": "Database",
     "appTypeCN": "数据库",
     "appversion": [
-        {"m_version":"2","s_version":["7.10"]},
+        {"m_version":"2","s_version":["10.3","7.10"]},
         {"m_version":"1","s_version":["8.10"]}
     ],
     "appdesc": "InfluxDB 是一个开源的时序数据库",

@@ -5,6 +5,7 @@
     "apptype": "Tools",
     "appTypeCN": "实用工具",
     "appversion": [
+        {"m_version":"2","s_version":["5.13"]},
         {"m_version":"1","s_version":["23.13"]}
     ],
     "appdesc": "实用的监控工具",

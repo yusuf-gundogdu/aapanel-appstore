@@ -5,6 +5,7 @@
     "apptype": "BuildWebsite",
     "appTypeCN": "建站",
     "appversion": [
+        {"m_version":"2.28.1","s_version":[]},
         {"m_version":"2.20","s_version":[]},
         {"m_version":"2.21","s_version":[]}
     ],
